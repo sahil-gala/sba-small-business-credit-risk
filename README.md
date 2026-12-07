@@ -26,6 +26,7 @@ A bank-style credit risk study of US small-business loans: which loans default, 
 |---|---|
 | Base sample | 818,865 loans; 97,236 defaults (11.9%) |
 | Default rate swings with the economy | 3.1% of FY2013 loans vs 27.6% of FY2007 loans |
+| Losses concentrate in pre-crisis vintages | FY2005–08 loans: 27.7% of dollars approved, 57.0% of all charge-offs (63.6% of charge-offs within 5 years) |
 | Interest rate cannot be a main model input | Blank for 100% of FY2000–FY2008 loans, so it is used only in the pricing step |
 | Business age was coded as a catch-all in early years | 69–77% of FY2000–FY2004 loans coded "3–4 years old" |
 | Zero-month terms leak the outcome | 909 loans in the FY2000–2009 file; 77% charged off vs 20.9% of all loans, so they are removed in cleaning |
