@@ -51,10 +51,17 @@ Every decision, with its row count and reason, is recorded in `Decision_log.xlsx
 ```
 Notebook/            Jupyter notebooks, in step order
 Decision_log.xlsx    Every data decision, the column map and the evidence for each input
+requirements.txt     Python packages needed to run the notebooks
 Output/              Charts and tables
 Data_raw/            Raw SBA files (not in the repository; download from the link above)
 Data_Clean/          Cleaned data (not in the repository; rebuilt by the notebooks)
 ```
+
+## How to run
+
+1. Install Python 3, then the packages: `pip install -r requirements.txt`
+2. Download the two 7(a) files (FY2000–FY2009 and FY2010–FY2019, version as of 2026-09-30) from the link in **Data** into `Data_raw/`. Keep the file names, for example `FOIA_7a_FY2000_FY2009_asof_260930.csv`.
+3. Start Jupyter (`jupyter notebook`), open the notebooks in `Notebook/` and run them in number order with **Kernel → Restart & Run All**.
 
 ## Tools
 
