@@ -1,0 +1,9 @@
+# Raw and cleaned data stay on this computer only
+Data_raw/
+Data_Clean/
+*.csv
+*.parquet
+
+# Jupyter and Excel temporary files
+.ipynb_checkpoints/
+~$*
